@@ -1,0 +1,13 @@
+[
+  {
+    "modid": "windowedfullscreen",
+    "name": "Windowed Fullscreen",
+    "description": "Adds a borderless windowed fullscreen option to Video Settings.",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "clientSideOnly": true,
+    "authorList": [
+      "Tarot"
+    ]
+  }
+]
